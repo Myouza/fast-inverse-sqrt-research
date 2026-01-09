@@ -38,5 +38,16 @@ from .optimizer import (
     generate_cuberoot_dataset
 )
 
-__version__ = "0.1.0"
+from .theoretical import (
+    compute_chebyshev_sigma,
+    compute_chebyshev_constant_fp32,
+    compute_chebyshev_constant_fp16,
+    compute_constant_from_sigma,
+    compute_sigma_from_constant,
+    analyze_constant,
+    warm_start_population,
+    get_known_constants
+)
+
+__version__ = "0.2.0"
 __author__ = "Xuanlin Zhu"
